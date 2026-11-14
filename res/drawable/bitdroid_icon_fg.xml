@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 bitDroid
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- bitDroid: natural colorful icon, each app in its own colors -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillType="evenOdd" android:fillColor="#FF2E3D66" android:pathData="M24.00,54.00 a30.00,30.00 0 1,0 60.00,0 a30.00,30.00 0 1,0 -60.00,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFFFFFFF" android:pathData="M29.00,54.00 a25.00,25.00 0 1,0 50.00,0 a25.00,25.00 0 1,0 -50.00,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FF1E2A4A" android:pathData="M55.05,52.18 L42.93,45.18 L40.83,48.82 L52.95,55.82 Z M39.78,47.00 a2.10,2.10 0 1,0 4.20,0 a2.10,2.10 0 1,0 -4.20,0 Z M51.90,54.00 a2.10,2.10 0 1,0 4.20,0 a2.10,2.10 0 1,0 -4.20,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFFF7A2F" android:pathData="M55.30,55.09 L67.52,40.54 L64.91,38.35 L52.70,52.91 Z M64.51,39.45 a1.70,1.70 0 1,0 3.40,0 a1.70,1.70 0 1,0 -3.40,0 Z M52.30,54.00 a1.70,1.70 0 1,0 3.40,0 a1.70,1.70 0 1,0 -3.40,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFFF7A2F" android:pathData="M50.60,54.00 a3.40,3.40 0 1,0 6.80,0 a3.40,3.40 0 1,0 -6.80,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB8C2DA" android:pathData="M73.40,54.00 a1.60,1.60 0 1,0 3.20,0 a1.60,1.60 0 1,0 -3.20,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB8C2DA" android:pathData="M52.40,75.00 a1.60,1.60 0 1,0 3.20,0 a1.60,1.60 0 1,0 -3.20,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB8C2DA" android:pathData="M31.40,54.00 a1.60,1.60 0 1,0 3.20,0 a1.60,1.60 0 1,0 -3.20,0 Z" />
+    <path android:fillType="evenOdd" android:fillColor="#FFB8C2DA" android:pathData="M52.40,33.00 a1.60,1.60 0 1,0 3.20,0 a1.60,1.60 0 1,0 -3.20,0 Z" />
+</vector>
